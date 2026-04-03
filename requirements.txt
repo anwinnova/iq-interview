@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+python-multipart
+python-dotenv
+faster-whisper
+gTTS
+PyMuPDF
+requests
+cloudinary
